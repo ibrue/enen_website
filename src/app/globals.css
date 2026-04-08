@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --color-accent: #0047FF;
+  --color-gray-light: #F5F5F5;
+  --color-gray-dark: #1A1A1A;
+  --color-gray-muted: #888888;
+  --font-pixel: "Courier New", "Courier", monospace;
+  --font-body: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Pixel cursor */
+* {
+  cursor: crosshair;
+}
+
+a, button, [role="button"] {
+  cursor: crosshair;
+}
+
+/* Base styles */
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pixel font utility — gives that blocky monospaced feel */
+.font-pixel {
+  font-family: var(--font-pixel);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Pixel border utility */
+.pixel-border {
+  border: 4px solid #000000;
+}
+
+.pixel-border-thin {
+  border: 2px solid #000000;
+}
+
+/* Block inversion hover effect */
+.block-invert {
+  transition: background-color 0.15s step-end, color 0.15s step-end;
+}
+
+.block-invert:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Block inversion for dark blocks */
+.block-invert-dark {
+  transition: background-color 0.15s step-end, color 0.15s step-end;
+}
+
+.block-invert-dark:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Pixel step animation */
+@keyframes pixel-shift {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(2px, 0); }
+  50% { transform: translate(2px, 2px); }
+  75% { transform: translate(0, 2px); }
+  100% { transform: translate(0, 0); }
+}
+
+.pixel-hover:hover {
+  animation: pixel-shift 0.3s steps(4);
+}
+
+/* Grid line animation for hero background */
+@keyframes grid-pulse {
+  0%, 100% { opacity: 0.03; }
+  50% { opacity: 0.08; }
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, #000 1px, transparent 1px),
+    linear-gradient(to bottom, #000 1px, transparent 1px);
+  background-size: 32px 32px;
+  animation: grid-pulse 4s ease-in-out infinite;
+}
+
+/* Block reveal animation */
+@keyframes block-reveal {
+  0% {
+    clip-path: inset(0 100% 0 0);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.block-reveal {
+  animation: block-reveal 0.6s steps(8) forwards;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000000;
+}
+
+/* Selection */
+::selection {
+  background: #000000;
+  color: #ffffff;
+}
+
+/* Mobile hamburger animation */
+@keyframes menu-block-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-item-reveal {
+  animation: menu-block-reveal 0.3s steps(4) forwards;
+}
