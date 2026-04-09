@@ -23,9 +23,9 @@ export default function Hero() {
 
         {/* Tagline */}
         <h1 className="font-pixel text-[10px] md:text-xs lg:text-sm uppercase tracking-[0.3em] mb-8 leading-relaxed">
-          Design for brands
+          Design. Build.
           <br />
-          that dare
+          Compete.
         </h1>
 
         {/* Decorative pixel line */}

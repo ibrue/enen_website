@@ -5,7 +5,7 @@ import ProjectGrid from "@/components/work/ProjectGrid";
 export const metadata: Metadata = {
   title: "Work — enen design",
   description:
-    "Selected design projects spanning brand identity, UI/UX, editorial design, and design systems.",
+    "Hardware design projects: smart glasses, combat robots, cycloidal gearboxes, competitive robotics, and manufacturing.",
 };
 
 export default function WorkPage() {
@@ -23,8 +23,8 @@ export default function WorkPage() {
             Selected Work
           </h1>
           <p className="text-sm md:text-base text-white/60 mt-4 max-w-xl leading-relaxed">
-            A collection of personal explorations and client projects — each one
-            built on the foundation of bold, precise design.
+            Hardware design, competitive robotics, and mechanical engineering —
+            from concept to manufactured product.
           </p>
         </div>
       </section>

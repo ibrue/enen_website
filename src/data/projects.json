@@ -1,101 +1,116 @@
 [
   {
-    "slug": "brand-identity-nova",
-    "title": "Nova Brand Identity",
-    "category": "Branding",
+    "slug": "smart-glasses-buildai",
+    "title": "Smart Glasses Hardware",
+    "category": "Product Design",
     "type": "client",
-    "client": "Nova Tech",
-    "year": "2026",
-    "role": "Brand Designer",
-    "description": "Complete brand identity system for a forward-thinking tech startup. Developed logo, color palette, typography guidelines, and comprehensive brand book.",
+    "client": "Build.ai",
+    "year": "2024",
+    "role": "Hardware Designer",
+    "description": "Designed smart-glasses hardware from concept through mass manufacturing in Shenzhen. Earned a patent for smart wearable device system with power-optimized image capture.",
     "coverColor": "#000000",
     "featured": true,
     "content": [
-      { "type": "text", "value": "Nova Tech approached us with a vision: create a brand that feels both cutting-edge and approachable. The result is a modular identity system built on geometric precision." },
-      { "type": "text", "value": "The logo mark consists of interlocking forms that suggest both innovation and connectivity. The color palette moves between deep navy and electric blue, grounded by warm neutrals." },
-      { "type": "text", "value": "Every touchpoint — from business cards to the digital platform — carries the same bold, confident voice. The brand system scales seamlessly from app icon to billboard." }
+      { "type": "text", "value": "Took the smart-glasses hardware from initial concept sketches through engineering validation and into mass manufacturing at facilities in Shenzhen, China." },
+      { "type": "text", "value": "The design process involved extensive prototyping, DFM analysis, and iteration with overseas manufacturing partners to achieve production-ready tolerances at scale." },
+      { "type": "text", "value": "This work resulted in a patent for a smart wearable device system featuring power-optimized image capture — solving a critical battery life challenge in compact wearable form factors." }
     ]
   },
   {
-    "slug": "pixel-magazine",
-    "title": "Pixel Magazine",
-    "category": "Editorial Design",
+    "slug": "cycloidal-gearbox",
+    "title": "Differential Cycloidal Gearbox",
+    "category": "Mechanical Design",
     "type": "personal",
     "year": "2025",
-    "role": "Art Director",
-    "description": "Self-initiated editorial project exploring the intersection of pixel art and modern print design. A 48-page magazine celebrating digital aesthetics in physical form.",
+    "role": "Inventor",
+    "description": "Invented a novel differential cycloidal gearbox design that reduces part count by over 30% compared to traditional approaches, improving manufacturability and reliability.",
     "coverColor": "#1A1A1A",
     "featured": true,
     "content": [
-      { "type": "text", "value": "Pixel Magazine is a love letter to the aesthetics of early computing. Each spread treats the grid as both constraint and canvas." },
-      { "type": "text", "value": "Typography is set on a strict 8px baseline grid. Imagery oscillates between high-resolution photography and deliberately pixelated compositions, creating visual tension." },
-      { "type": "text", "value": "The project explores how digital-native visual language translates to the tactile world of print — and what gets lost and gained in translation." }
+      { "type": "text", "value": "Traditional cycloidal gearboxes require a complex assembly of pins, eccentric shafts, and output discs. This new design fundamentally rethinks the architecture." },
+      { "type": "text", "value": "By integrating the differential mechanism directly into the cycloidal stage, the part count drops by over 30% — fewer parts means fewer failure points, simpler assembly, and lower manufacturing cost." },
+      { "type": "text", "value": "The gearbox is designed for applications in robotics and automation where high torque density and compact form factor are critical." }
     ]
   },
   {
-    "slug": "arc-app-redesign",
-    "title": "Arc App Redesign",
-    "category": "UI/UX Design",
-    "type": "client",
-    "client": "Arc Systems",
-    "year": "2025",
-    "role": "Product Designer",
-    "description": "End-to-end redesign of a productivity application serving 50K+ daily users. Focused on simplifying complex workflows while maintaining power-user capabilities.",
-    "coverColor": "#F5F5F5",
-    "featured": true,
-    "content": [
-      { "type": "text", "value": "Arc's existing app was powerful but overwhelming. Our redesign stripped away visual noise while preserving every function users relied on." },
-      { "type": "text", "value": "We introduced a progressive disclosure model: simple by default, powerful on demand. The new interface reduces time-to-task by 40% for common workflows." },
-      { "type": "text", "value": "The design system we built — 200+ components, 12 layout patterns — now serves as the foundation for Arc's entire product ecosystem." }
-    ]
-  },
-  {
-    "slug": "monochrome-poster-series",
-    "title": "Monochrome Series",
-    "category": "Graphic Design",
+    "slug": "combat-robots",
+    "title": "3lb Combat Robots",
+    "category": "Robotics",
     "type": "personal",
-    "year": "2025",
-    "role": "Designer",
-    "description": "A series of 12 posters exploring the extremes of black and white. Each piece uses only two values to create depth, texture, and emotion.",
+    "year": "2024",
+    "role": "Designer & Fabricator",
+    "description": "Designed and fabricated competitive 3lb combat robots — from CAD to CNC machining, electronics integration, and arena combat.",
     "coverColor": "#000000",
     "featured": true,
     "content": [
-      { "type": "text", "value": "Constraint breeds creativity. This series proves that two colors are more than enough to create visual complexity." },
-      { "type": "text", "value": "Each poster uses a different technique — halftone, dithering, stippling, solid blocks — to achieve tonal range within the binary palette." },
-      { "type": "text", "value": "The series was exhibited at the Type Directors Club and has been featured in several design publications." }
+      { "type": "text", "value": "Combat robotics is engineering under the most extreme constraints: weight limits measured in grams, impacts measured in thousands of G's, and matches measured in minutes." },
+      { "type": "text", "value": "Each robot was designed in Fusion 360, with custom CNC-machined aluminum frames, hardened steel weapon components, and carefully packaged electronics for maximum survivability." },
+      { "type": "text", "value": "The design-build-compete cycle is the fastest feedback loop in engineering — every fight reveals what works and what breaks." }
     ]
   },
   {
-    "slug": "relay-design-system",
-    "title": "Relay Design System",
-    "category": "Design Systems",
-    "type": "client",
-    "client": "Relay Inc.",
-    "year": "2024",
-    "role": "Design Systems Lead",
-    "description": "Built a scalable design system from the ground up for a fast-growing SaaS company. The system serves 8 product teams across web and mobile.",
+    "slug": "vex-world-championship",
+    "title": "VEX Robotics World Champion",
+    "category": "Competitive Robotics",
+    "type": "personal",
+    "year": "2022",
+    "role": "Lead Designer & Driver",
+    "description": "Won the VEX Robotics World Championship twice, competing against 10,000+ teams globally. Designed, built, and drove championship-winning robots.",
+    "coverColor": "#F5F5F5",
+    "featured": true,
+    "content": [
+      { "type": "text", "value": "The VEX Robotics Competition is the world's largest robotics program. Winning Worlds — twice — required not just strong engineering, but strategic design thinking under competition pressure." },
+      { "type": "text", "value": "Each season brought a new game with unique mechanical challenges. The robots featured custom drivetrain designs, pneumatic mechanisms, and sensor-driven autonomous routines." },
+      { "type": "text", "value": "Beyond the competition robots themselves, this work developed core skills in rapid prototyping, iterative design, and performing under pressure." }
+    ]
+  },
+  {
+    "slug": "jacks-vex-u",
+    "title": "JACKS VEX U Team",
+    "category": "Robotics",
+    "type": "personal",
+    "client": "SDSU",
+    "year": "2025",
+    "role": "Founder & Team Lead",
+    "description": "Founded the JACKS VEX U team at South Dakota State University. Won Excellence Award at Worlds, placed 2nd in global skills, and raised $50K+ in funding.",
     "coverColor": "#1A1A1A",
     "featured": false,
     "content": [
-      { "type": "text", "value": "Relay was scaling fast and their products were diverging visually. We unified everything under one design language." },
-      { "type": "text", "value": "The system includes 150+ components with built-in accessibility, responsive behavior, and dark mode support — all documented in a living Storybook." },
-      { "type": "text", "value": "Since launch, the system has cut design-to-dev handoff time by 60% and eliminated visual inconsistencies across products." }
+      { "type": "text", "value": "Started the JACKS VEX U program from scratch — recruiting members, securing funding, building infrastructure, and establishing a competitive culture." },
+      { "type": "text", "value": "The team earned the Excellence Award at the VEX U World Championship and placed 2nd globally in the Robot Skills Challenge, competing against established university programs." },
+      { "type": "text", "value": "Raised over $50,000 in funding through university grants, corporate sponsorships, and community partnerships to sustain the program long-term." }
     ]
   },
   {
-    "slug": "type-experiments",
-    "title": "Type Experiments",
-    "category": "Typography",
+    "slug": "enen-manufacturing",
+    "title": "ENEN Design Studio",
+    "category": "Manufacturing",
     "type": "personal",
-    "year": "2024",
-    "role": "Type Designer",
-    "description": "Ongoing experimental typography project pushing the boundaries of letterform design through code-generated and hand-drawn approaches.",
+    "year": "2025",
+    "role": "Founder",
+    "description": "Founded ENEN Design with an in-house 6-printer manufacturing setup. Generated $16K+ revenue in 2025 through custom hardware design and production.",
+    "coverColor": "#000000",
+    "featured": false,
+    "content": [
+      { "type": "text", "value": "ENEN Design is a hardware design studio built on the principle that great products come from controlling the full pipeline — from CAD to finished part." },
+      { "type": "text", "value": "The in-house manufacturing setup includes 6 3D printers running production runs, enabling rapid iteration and small-batch manufacturing without outsourcing." },
+      { "type": "text", "value": "In 2025 alone, the studio generated over $16,000 in revenue through custom design work and manufactured products — proving that small-scale, high-quality hardware businesses are viable." }
+    ]
+  },
+  {
+    "slug": "cad-challenge-champion",
+    "title": "Autodesk CAD Challenge",
+    "category": "CAD Design",
+    "type": "personal",
+    "year": "2022",
+    "role": "National Champion",
+    "description": "Won the Autodesk Make It Real CAD Challenge as National Champion in 2022, with two additional National Finalist placements.",
     "coverColor": "#F5F5F5",
     "featured": false,
     "content": [
-      { "type": "text", "value": "What happens when you let algorithms draw letters? What about when you draw them blindfolded? This project is an open-ended exploration of both." },
-      { "type": "text", "value": "Some specimens are generated through Processing sketches that distort classic typefaces. Others are hand-drawn with deliberate imperfection." },
-      { "type": "text", "value": "The project lives at the intersection of precision and chaos — which, in the end, is where the most interesting typography happens." }
+      { "type": "text", "value": "The Autodesk Make It Real Challenge tests the ability to solve real-world engineering problems through CAD design and manufacturing feasibility." },
+      { "type": "text", "value": "The winning design demonstrated advanced surfacing techniques, assembly optimization, and a clear path from digital design to physical production." },
+      { "type": "text", "value": "Earning National Champion in 2022 and two additional National Finalist placements across competition years validated a design-first engineering approach." }
     ]
   }
 ]

@@ -11,9 +11,9 @@ export default function Footer() {
               enen®
             </p>
             <p className="text-sm text-gray-muted leading-relaxed">
-              Design studio crafting bold,
+              Hardware design studio.
               <br />
-              pixel-perfect experiences.
+              Design. Build. Compete.
             </p>
           </div>
 
@@ -25,7 +25,6 @@ export default function Footer() {
             <div className="flex flex-col gap-2">
               {[
                 { href: "/work", label: "Work" },
-                { href: "/blog", label: "Blog" },
                 { href: "/about", label: "About" },
                 { href: "/schedule", label: "Schedule" },
               ].map((link) => (
@@ -47,26 +46,18 @@ export default function Footer() {
             </p>
             <div className="flex flex-col gap-2">
               <a
-                href="mailto:hello@enen.design"
+                href="mailto:ianbrueggeman@gmail.com"
                 className="text-sm text-white/70 hover:text-accent transition-colors w-fit"
               >
-                hello@enen.design
+                ianbrueggeman@gmail.com
               </a>
               <a
-                href="https://twitter.com/enendesign"
+                href="https://linkedin.com/in/ianbrueggeman"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-white/70 hover:text-accent transition-colors w-fit"
               >
-                Twitter / X
-              </a>
-              <a
-                href="https://instagram.com/enendesign"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-white/70 hover:text-accent transition-colors w-fit"
-              >
-                Instagram
+                LinkedIn
               </a>
             </div>
           </div>

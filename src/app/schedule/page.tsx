@@ -5,7 +5,7 @@ import CalEmbed from "./CalEmbed";
 export const metadata: Metadata = {
   title: "Schedule — enen design",
   description:
-    "Book a call to discuss your next design project with enen design.",
+    "Book a call with Ian Brueggeman to discuss hardware design, robotics, or product development.",
 };
 
 export default function SchedulePage() {
@@ -23,8 +23,8 @@ export default function SchedulePage() {
             Let&apos;s Talk
           </h1>
           <p className="text-sm md:text-base text-white/60 max-w-xl leading-relaxed">
-            Book a time that works for you. We&apos;ll discuss your project, goals,
-            and how enen design can help bring your vision to life.
+            Whether you have a hardware project, a robotics challenge, or just
+            want to connect — book a time that works for you.
           </p>
         </div>
       </section>
@@ -60,10 +60,10 @@ export default function SchedulePage() {
           Prefer email?
         </p>
         <a
-          href="mailto:hello@enen.design"
+          href="mailto:ianbrueggeman@gmail.com"
           className="font-pixel text-xs md:text-sm hover:text-accent transition-colors"
         >
-          hello@enen.design
+          ianbrueggeman@gmail.com
         </a>
       </BlockSection>
 
@@ -76,8 +76,8 @@ export default function SchedulePage() {
             bg: "bg-black text-white",
           },
           {
-            label: "Timezone",
-            value: "Flexible scheduling",
+            label: "Location",
+            value: "South Dakota",
             bg: "bg-accent text-white",
           },
           {

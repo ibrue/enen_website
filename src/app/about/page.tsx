@@ -5,29 +5,29 @@ import PixelButton from "@/components/ui/PixelButton";
 export const metadata: Metadata = {
   title: "About — enen design",
   description:
-    "enen design is a studio built on precision, contrast, and bold creative vision.",
+    "Ian Brueggeman — mechanical engineer, 2× VEX World Champion, hardware designer, and founder of enen design.",
 };
 
 const skills = [
-  "Brand Identity",
-  "UI/UX Design",
-  "Design Systems",
-  "Editorial Design",
-  "Typography",
-  "Art Direction",
-  "Motion Design",
-  "Creative Strategy",
+  "Product Design",
+  "Mechanical Engineering",
+  "Robotics",
+  "DFM / Manufacturing",
+  "3D Printing",
+  "CNC Machining",
+  "Electronics Integration",
+  "Competitive Robotics",
 ];
 
 const tools = [
-  "Figma",
-  "After Effects",
-  "Illustrator",
-  "Photoshop",
-  "Blender",
-  "CSS/HTML",
-  "Framer",
-  "Webflow",
+  "Fusion 360",
+  "SolidWorks",
+  "AutoCAD",
+  "3D Printers (FDM/SLA)",
+  "CNC Mill",
+  "Laser Cutter",
+  "KiCad",
+  "Python",
 ];
 
 export default function AboutPage() {
@@ -40,23 +40,54 @@ export default function AboutPage() {
             About
           </p>
           <h1 className="font-pixel text-sm md:text-base lg:text-lg leading-relaxed mb-8">
-            Design is how it works.
+            I design, build,
             <br />
-            And how it feels.
+            and compete.
           </h1>
           <div className="max-w-2xl space-y-4 text-white/70 text-sm md:text-base leading-relaxed">
             <p>
-              enen design is a creative studio focused on crafting bold,
-              precise visual experiences. Founded on the belief that great
-              design lives at the intersection of constraint and ambition.
+              I&apos;m Ian Brueggeman — a Mechanical Engineering student at South
+              Dakota State University and the founder of enen design.
             </p>
             <p>
-              Every pixel matters. Every grid line has purpose. Every choice
-              — from typeface to whitespace — is intentional. We don&apos;t do
-              decoration. We do communication.
+              I&apos;ve taken smart glasses from concept to mass manufacturing in
+              Shenzhen, earned a patent for wearable device technology, won the
+              VEX Robotics World Championship twice against 10,000+ teams, and
+              built a hardware design studio generating $16K+ in revenue with a
+              6-printer in-house manufacturing setup.
+            </p>
+            <p>
+              I believe the best way to learn is by building. Good engineering
+              is simple, elegant, and functional. Competition brings out the
+              best in people.
             </p>
           </div>
         </div>
+      </section>
+
+      {/* Highlights */}
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-0">
+        {[
+          {
+            title: "2× World Champion",
+            desc: "VEX Robotics World Championship winner, competing against 10,000+ teams globally.",
+          },
+          {
+            title: "Patent Holder",
+            desc: "Smart wearable device system with power-optimized image capture.",
+          },
+          {
+            title: "National CAD Champion",
+            desc: "Autodesk Make It Real Challenge — National Champion 2022, 2× National Finalist.",
+          },
+        ].map((item) => (
+          <div key={item.title} className="pixel-border bg-white p-8 md:p-10">
+            <h3 className="font-pixel text-[10px] mb-3">{item.title}</h3>
+            <p className="text-sm text-gray-muted leading-relaxed">
+              {item.desc}
+            </p>
+          </div>
+        ))}
       </section>
 
       {/* Philosophy */}
@@ -67,15 +98,15 @@ export default function AboutPage() {
               Philosophy
             </p>
             <h2 className="font-pixel text-xs mb-4 leading-relaxed">
-              Less noise.
+              Build first.
               <br />
-              More signal.
+              Theorize later.
             </h2>
             <p className="text-sm text-white/60 leading-relaxed">
-              Good design strips away the unnecessary to reveal what matters.
-              We believe in systems over one-offs, consistency over novelty,
-              and clarity over cleverness. The best work is invisible — it
-              just works.
+              The fastest path to a great product is through prototypes, not
+              slide decks. I believe in getting metal (or plastic) in hand as
+              early as possible. Every iteration teaches something a simulation
+              can&apos;t.
             </p>
           </div>
           <div className="bg-white pixel-border p-8 md:p-12">
@@ -83,15 +114,15 @@ export default function AboutPage() {
               Approach
             </p>
             <h2 className="font-pixel text-xs mb-4 leading-relaxed">
-              Strategy first.
+              Concept to
               <br />
-              Then pixels.
+              production.
             </h2>
             <p className="text-sm text-gray-muted leading-relaxed">
-              Every project begins with understanding — the brand, the
-              audience, the goal. Design decisions are rooted in strategy, not
-              trends. We build things that last because they&apos;re built on
-              solid thinking.
+              enen design controls the full pipeline — CAD, prototyping,
+              manufacturing, and testing. With 6 printers running in-house,
+              we iterate fast and ship real products. No hand-waving. No
+              vaporware.
             </p>
           </div>
         </div>
@@ -136,18 +167,42 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Education */}
+      <BlockSection variant="black">
+        <div className="max-w-2xl">
+          <p className="font-pixel text-[10px] text-gray-muted uppercase tracking-wider mb-6">
+            Education
+          </p>
+          <h2 className="font-pixel text-xs md:text-sm mb-2 leading-relaxed">
+            South Dakota State University
+          </h2>
+          <p className="text-sm text-white/60 mb-6">
+            B.S. Mechanical Engineering
+          </p>
+          <p className="text-sm text-white/40">
+            Founder, JACKS VEX U Team — Excellence Award at Worlds, 2nd in
+            global skills, $50K+ raised in funding.
+          </p>
+        </div>
+      </BlockSection>
+
       {/* CTA */}
-      <BlockSection variant="black" className="text-center">
+      <BlockSection variant="white" className="text-center">
         <h2 className="font-pixel text-xs md:text-sm mb-4 leading-relaxed">
-          Ready to start a project?
+          Currently exploring opportunities
         </h2>
-        <p className="text-sm text-white/60 mb-8 max-w-md mx-auto">
-          Whether you need a complete brand identity or a single landing page,
-          let&apos;s talk about how to make it bold.
+        <p className="text-sm text-gray-muted mb-8 max-w-md mx-auto">
+          Interested in mechanical engineering, robotics, and product design
+          roles. Let&apos;s connect.
         </p>
-        <PixelButton href="/schedule" variant="white">
-          Book a Call
-        </PixelButton>
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <PixelButton href="/schedule" variant="black">
+            Book a Call
+          </PixelButton>
+          <PixelButton href="mailto:ianbrueggeman@gmail.com" variant="outline">
+            Email Me
+          </PixelButton>
+        </div>
       </BlockSection>
     </div>
   );

@@ -6,11 +6,11 @@ import Footer from "@/components/layout/Footer";
 export const metadata: Metadata = {
   title: "enen design",
   description:
-    "Design studio crafting bold, pixel-perfect experiences for brands that dare.",
+    "Hardware design studio by Ian Brueggeman. Design. Build. Compete.",
   openGraph: {
     title: "enen design",
     description:
-      "Design studio crafting bold, pixel-perfect experiences for brands that dare.",
+      "Hardware design studio by Ian Brueggeman. Design. Build. Compete.",
     type: "website",
   },
 };
